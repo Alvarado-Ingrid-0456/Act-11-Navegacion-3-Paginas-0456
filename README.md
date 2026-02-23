@@ -3,6 +3,11 @@
 A new Flutter project.
 
 ## Getting Started
+## Mi prompt navegación 3 páginas
+
+Por favor:
+Lenguaje Dart Flutter, Nivel principiante. 
+Ejemplo de navegación entre 3 páginas, utilizando rutas nombradas, desde main llamar a la página 1, en la página 1 mostrar en appBar el título 'Inicio' color blanco con fondo azul y en body, en una columna mostrar texto (Página Inicial) más un botón para ir a la segunda página, en la segunda página mostrar el appBar 'Segunda Página' color negro con fondo morado claro y en body mostrar una imagen desde la red, más un botón para ir a la tercera página, en la tercera página en appBar mostrar título 'Tercera Página' color morado claro con fondo de color azul fuerte y en body mostrar un container de 200x200, azul claro. Debe ser atractivo, con fácil navegación y mostrar todo el código en un solo archivo.
 
 This project is a starting point for a Flutter application.
 
